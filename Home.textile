@@ -12,4 +12,3 @@ Roadmap
 8. Add settings menu to manage mocks
 9. Task item three dots - Refactor menu and make the same menu appear on right click
 9. Task three dots - Move to top
-10. Task three dots - Add subtasks
