@@ -7,7 +7,7 @@ Roadmap
 3. Animations
 4. Common create modal
 5. Adding tooltips
-6. Change icon to tick mark on hover of task item (to mark/unmark complete state)
+6. Change icon to tick mark on hover of task item (to mark/unmark complete state) - DONE
 7. Starred recently section
 8. Add settings menu to manage mocks
 9. Task item three dots - Refactor menu and make the same menu appear on right click
